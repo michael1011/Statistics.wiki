@@ -23,4 +23,4 @@ But this plugin does not only collect stats of your players but also of your ser
 * how many ram the server had
 * how much of that ram were free
 
-To get this data you can you the command (command wiki cooming soon) or my [StatisticsGUI](https://github.com/michael1011/StatisticsGUI) plugin.
+To get this data you can you the command ([command wiki](https://github.com/michael1011/Statistics/wiki/Command)) or my [StatisticsGUI](https://github.com/michael1011/StatisticsGUI) plugin.
