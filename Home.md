@@ -14,7 +14,7 @@ Statistics is a Bukkit/Spigot plugin to collect Statistics about your users. It 
 
 The stats of the player are live. The plugin will send it direct to the database when the player kills a mob, connects to the server, etc...
 
-But this plugin does not only collect stats of your players but also of your server in an intervall you can edit in the "config.yml" file. The server stats contain:
+But this plugin does not only collect stats of your players but also of your server in an interval you can edit in the "config.yml" file. The server stats contain:
 
 * the time when the stat were collected
 * the current tps
