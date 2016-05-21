@@ -21,4 +21,4 @@ The command system is really simple. There is only the command "/stat". **You wi
 - */stat gui player*: shows a gui with the stats of player
 - */stat gui server*: shows a gui with the stats of the server
 
-*A really cool GUI feature is cooming soon*
+When you are in the gui of the server klick on the right item wich shows the ram usage. You will get a map that shows the ram usage of the last 20 measures.
